@@ -22,4 +22,4 @@ Windows SmartScreen may warn on the first run because Lia is not code-signed yet
 
 ## License
 
-Copyright (c) Danaor. All rights reserved. Free to use; see [LICENSE](LICENSE). Third-party components and their licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To report a security issue, see [SECURITY.md](SECURITY.md).
+Copyright (c) 2026 Naor Daniel. All rights reserved. Free to use; see [LICENSE](LICENSE). Third-party components and their licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To report a security issue, see [SECURITY.md](SECURITY.md).
