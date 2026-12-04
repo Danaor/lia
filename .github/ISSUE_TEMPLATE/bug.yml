@@ -1,0 +1,34 @@
+name: Bug
+description: Something in Lia does not work as it should
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Lia version
+      description: Settings > Advanced > About
+      placeholder: "1.6.22"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Installed with
+      options: [Setup (installer), Portable (zip), Not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+      description: The steps, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: >-
+        Windows version, a screenshot, the time it happened. Settings > Advanced > Report a problem
+        makes a zip of the log (no API keys or personal lists). Issues are public - if you would
+        rather keep the zip private, email it to local.inference.assistant@gmail.com instead.

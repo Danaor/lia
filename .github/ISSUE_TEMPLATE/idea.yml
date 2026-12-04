@@ -1,0 +1,11 @@
+name: Idea
+description: Something Lia could do, or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would you like Lia to do, and when would you use it?
+    validations:
+      required: true

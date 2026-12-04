@@ -20,6 +20,11 @@ Windows SmartScreen may warn on the first run because Lia is not code-signed yet
 - **Lia is not in the tray after a reboot:** Settings > Advanced > *Report a problem* collects what is needed to find out why (personal details removed).
 - **The tray icon is hidden** behind the `^` arrow: drag it next to the clock once and it stays.
 
+## Bugs, ideas and feedback
+
+- **Email:** [local.inference.assistant@gmail.com](mailto:local.inference.assistant@gmail.com) - no account needed. In Lia: Settings > Advanced > *Report a problem* makes a zip of the log and settings (no API keys or personal lists): attach it to your mail.
+- **GitHub:** [open an issue](https://github.com/Danaor/lia/issues/new/choose) - a bug or an idea. Issues are public: do not attach the zip there if you would rather keep it private, email it instead.
+
 ## License
 
 Copyright (c) 2026 Naor Daniel. All rights reserved. Free to use; see [LICENSE](LICENSE). Third-party components and their licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To report a security issue, see [SECURITY.md](SECURITY.md).
