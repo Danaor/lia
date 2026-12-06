@@ -45,9 +45,12 @@
 </div>
 
 <p align="center" dir="rtl">
-<img src="assets/slide_4.png" alt="דוגמה 1: והוא אומר לי מה לענות" width="32%">
-<img src="assets/slide_5.png" alt="דוגמה 2: והוא זוכר את השאלות החשובות" width="32%">
-<img src="assets/slide_6.png" alt="דוגמה 3: הדגל האדום עולה בזמן אמת" width="32%">
+<img src="assets/slide_4.png" alt="דוגמה 1: והוא אומר לי מה לענות" width="49%">
+<img src="assets/slide_5.png" alt="דוגמה 2: והוא זוכר את השאלות החשובות" width="49%">
+</p>
+
+<p align="center">
+<img src="assets/slide_6.png" alt="דוגמה 3: הדגל האדום עולה בזמן אמת" width="49%">
 </p>
 
 <div dir="rtl">
