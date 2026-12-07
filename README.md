@@ -15,6 +15,8 @@
 </tr>
 </table>
 
+<p dir="rtl"><b>עובד עם Claude Desktop ו-Claude Code</b> (לא באתר ולא באפליקציה בטלפון).</p>
+
 <p dir="rtl"><sub>בעמוד ההורדה, תחת <b>Assets</b>. חינם, Windows 10 / 11, רץ על המחשב שלך. Lia מתעדכנת לבד.</sub></p>
 
 [![Release](https://img.shields.io/github/v/release/Danaor/lia?color=6A5BE2&label=version)](https://github.com/Danaor/lia/releases/latest)
