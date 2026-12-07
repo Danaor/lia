@@ -4,7 +4,18 @@
 
 <br>
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-Free-6A5BE2?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Danaor/lia/releases/latest)
+<h3 dir="rtl">קונקטור שמתמלל את הפגישות שלך בעברית בזמן אמת,<br>מתחבר ל-Claude, והוא אומר לך מה להגיד.</h3>
+
+<a href="https://github.com/Danaor/lia/releases/latest"><img src="https://img.shields.io/badge/Download-Latest_version_for_Windows-6A5BE2?style=for-the-badge&logo=windows11&logoColor=white&labelColor=4B3FB8" alt="הורדת הגרסה האחרונה ל-Windows" height="44"></a>
+
+<table dir="rtl">
+<tr>
+<td align="center"><b>Lia-Setup-…exe</b><br>התקנה רגילה (מומלץ)</td>
+<td align="center"><b>Lia-Portable-…zip</b><br>בלי התקנה: מחלצים ומפעילים</td>
+</tr>
+</table>
+
+<p dir="rtl"><sub>בעמוד ההורדה, תחת <b>Assets</b>. חינם, Windows 10 / 11, רץ על המחשב שלך. Lia מתעדכנת לבד.</sub></p>
 
 [![Release](https://img.shields.io/github/v/release/Danaor/lia?color=6A5BE2&label=version)](https://github.com/Danaor/lia/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6.svg)](https://github.com/Danaor/lia/releases/latest)
