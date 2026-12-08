@@ -19,6 +19,10 @@
 
 <p dir="rtl"><sub>בעמוד ההורדה, תחת <b>Assets</b>. חינם, Windows 10 / 11, רץ על המחשב שלך. Lia מתעדכנת לבד.</sub></p>
 
+<a href="https://danaor.github.io/lia/watch/"><img src="assets/howto_video.jpg" alt="סרטון של דקה: איך מתחילים עם Lia" width="72%"></a>
+
+<p dir="rtl"><b><a href="https://danaor.github.io/lia/watch/">▶ סרטון של דקה: איך מתחילים</a></b></p>
+
 [![Release](https://img.shields.io/github/v/release/Danaor/lia?color=6A5BE2&label=version)](https://github.com/Danaor/lia/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6.svg)](https://github.com/Danaor/lia/releases/latest)
 [![Runs on your PC](https://img.shields.io/badge/runs-on%20your%20PC-2ea44f.svg)](#private)
