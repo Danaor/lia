@@ -17,7 +17,9 @@
 
 <p dir="rtl"><b>עובד עם אפליקציית Claude Desktop</b> (לא באתר ולא באפליקציה בטלפון).</p>
 
-<p dir="rtl"><sub>בעמוד ההורדה, תחת <b>Assets</b>. חינם, Windows 10 / 11, רץ על המחשב שלך. Lia מתעדכנת לבד.</sub></p>
+<p dir="rtl"><sub>בעמוד ההורדה, תחת <b>Assets</b>. Windows 10 / 11, רץ על המחשב שלך. Lia מתעדכנת לבד.</sub></p>
+
+<p dir="rtl"><sub>Lia חינמית לכל אדם, גם בעבודה. ארגון שרוצה להטמיע אותה לצוות או לחברה, מוזמן ליצור איתי קשר: <a href="mailto:local.inference.assistant@gmail.com">local.inference.assistant@gmail.com</a></sub></p>
 
 <a href="https://danaor.github.io/lia/watch/"><img src="assets/howto_video.jpg" alt="סרטון של דקה: איך מתחילים עם Lia" width="72%"></a>
 
@@ -222,4 +224,4 @@ Windows SmartScreen may warn on the first run because Lia is not code-signed yet
 
 ## License
 
-Copyright (c) 2026 Naor Daniel. All rights reserved. Free to use; see [LICENSE](LICENSE). Third-party components and their licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To report a security issue, see [SECURITY.md](SECURITY.md).
+Copyright (c) 2026 Naor Daniel. All rights reserved. Lia is free for individuals, at home and at work. If your organization would like to roll it out to a team, please get in touch: [local.inference.assistant@gmail.com](mailto:local.inference.assistant@gmail.com). See [LICENSE](LICENSE). Third-party components and their licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To report a security issue, see [SECURITY.md](SECURITY.md).
