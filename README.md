@@ -175,6 +175,29 @@ Lia היא הרבה יותר מהחיבור ל-Claude. היא עובדת מצו�
 - מפתחות ה-API נשמרים מוצפנים על המחשב.
 - עדכונים מותקנים רק אם הם חתומים במפתח של Lia.
 
+<a name="connections"></a>
+
+### לאן Lia מתחברת
+
+Lia לא אוספת שום מידע עליך ולא סופרת שימוש: אין טלמטריה, ואין שרת של Lia. אלה כל החיבורים שלה לאינטרנט.
+
+**לבד, בלי פעולה שלך:**
+
+- **בדיקת עדכונים (GitHub):** דקה וחצי אחרי ההפעלה, ואחר כך כל 12 שעות. גרסה חדשה יורדת ומותקנת רק אם החתימה שלה תקינה. אפשר לכבות בהגדרות.
+- **מודלים (Hugging Face):** מודל שלא נמצא במחשב יורד בפעם הראשונה שצריך אותו. בטעינת מודל Whisper נבדקת שם גם רשימת הקבצים שלו.
+- **מפתחות API:** אם שמרת מפתח של OpenAI או Gemini, Lia בודקת מול השירות פעם אחת אחרי ההפעלה שהמפתח תקין.
+
+**רק כשבחרת בזה:**
+
+- **תמלול או סיכום בענן:** השמע או הטקסט נשלחים ל-OpenAI או ל-Gemini, עם המפתח שלך.
+- **Claude:** כשמבקשים מ-Claude לקרוא פגישה, הטקסט עובר לחשבון ה-Claude שלך.
+- **מודל סיכום מקומי:** יורד דרך Ollama כשלוחצים להוריד אותו.
+- **המילון העברי:** יורד מ-GitHub כשמפעילים את תיקון המילים.
+- **שרת תמלול ביתי:** חיבור למחשב שלך ברשת, למשל דרך Tailscale.
+- **קישורים:** סרטון ההדרכה, מייל משוב ודפי עזרה נפתחים בדפדפן.
+
+**נשאר במחשב:** ההקלטות, התמלולים, הסיכומים המקומיים, קריאת הכתוביות של Teams, היומן של Outlook, והחיבור ל-Claude Desktop, שעובד בתוך המחשב בלבד.
+
 ### התקנה ועדכונים
 
 - Windows 10 או 11. לא צריך כרטיס גרפי, ולא צריך הרשאות מנהל.
@@ -198,6 +221,27 @@ Lia היא הרבה יותר מהחיבור ל-Claude. היא עובדת מצו�
 - Summaries three ways: Claude, your own OpenAI or Gemini API key, or a local model on an NVIDIA GPU.
 - File transcription, dictation into any window (`Ctrl+Space`), a full Hebrew or English interface.
 - Everything runs on your computer. Cloud transcription only if you choose it, with your own key.
+
+### Where Lia connects
+
+Lia collects no information about you and counts no usage: no telemetry, and there is no Lia server. These are all of its internet connections.
+
+**On its own:**
+
+- **Update check (GitHub):** 90 seconds after start, then every 12 hours. A new version is downloaded and installed only if its signature checks out. Can be turned off in Settings.
+- **Models (Hugging Face):** a model that is not on the PC is downloaded the first time it is needed. When a Whisper model loads, its file list is checked there too.
+- **API keys:** if you saved an OpenAI or Gemini key, Lia checks once after start, with that service, that the key works.
+
+**Only when you choose it:**
+
+- **Cloud transcription or summaries:** the audio or text goes to OpenAI or Gemini, with your own key.
+- **Claude:** when you ask Claude to read a meeting, the text goes to your Claude account.
+- **Local summary model:** downloaded through Ollama when you click to download it.
+- **Hebrew dictionary:** downloaded from GitHub when you turn on the word fix.
+- **Home transcription server:** a connection to your own PC on your network, e.g. through Tailscale.
+- **Links:** the how-to video, feedback mail and help pages open in your browser.
+
+**Stays on your PC:** recordings, transcripts, local summaries, reading the Teams captions, the Outlook calendar, and the link to Claude Desktop, which works inside the PC only.
 
 ## Download
 
