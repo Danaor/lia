@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lia - איך מתחילים</title>
-<meta name="description" content="סרטון של דקה: מתקינים את Lia, מתחילים פגישה, ואומרים ל-Claude Desktop להסתכל בליה.">
-<meta property="og:title" content="Lia - איך מתחילים (סרטון של דקה)">
+<title>Lia - סרטונים</title>
+<meta name="description" content="סרטונים קצרים על Lia: איך מתחילים, Claude בפגישה שלכם, וכל פגישה בכל מקום.">
+<meta property="og:title" content="Lia - סרטונים קצרים">
 <meta property="og:image" content="https://danaor.github.io/lia/assets/howto_video.jpg">
 <meta property="og:type" content="video.other">
 <link rel="icon" href="../assets/hero.png">
@@ -15,33 +15,103 @@
   body{margin:0;background:#F6F6F3;color:#17171E;font-family:"Segoe UI",Heebo,Arial,sans-serif}
   main{max-width:980px;margin:0 auto;padding:28px 16px 48px}
   h1{font-size:clamp(24px,4.4vw,38px);margin:0 0 6px;line-height:1.2}
+  h2{font-size:clamp(19px,3vw,24px);margin:34px 0 12px}
   p.sub{font-size:clamp(16px,2.4vw,20px);color:#4A4C57;margin:0 0 20px}
-  video{display:block;width:100%;height:auto;border-radius:18px;background:#000;box-shadow:0 18px 50px rgba(15,23,42,.14)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:18px;background:#000;box-shadow:0 18px 50px rgba(15,23,42,.14)}
   .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
   a.btn{display:inline-block;text-decoration:none;font-weight:800;font-size:18px;color:#fff;background:var(--g);
         border-radius:999px;padding:13px 28px}
   a.link{color:#5A4BD6;font-weight:700;text-decoration:none;font-size:17px}
   ol{font-size:18px;line-height:1.7;padding-inline-start:22px;margin:22px 0 0}
   bdi{unicode-bidi:isolate}
+  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+  a.card{display:block;text-decoration:none;color:inherit;background:#fff;border:2px solid #E6E4EE;border-radius:16px;overflow:hidden}
+  a.card:hover,a.card:focus-visible{border-color:#6A5BE2;outline:none}
+  a.card.on{border-color:#6A5BE2;box-shadow:0 8px 26px rgba(106,91,226,.18)}
+  a.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#ECEAF6}
+  a.card .t{font-weight:800;font-size:18px;padding:12px 14px 2px}
+  a.card .d{color:#4A4C57;font-size:15px;padding:0 14px 14px}
+  a.card .len{color:#5A4BD6;font-weight:700}
 </style>
 </head>
 <body>
 <main>
-  <h1>איך מתחילים עם <bdi>Lia</bdi></h1>
-  <p class="sub">סרטון של דקה: <bdi>Claude</bdi> יושב איתכם בפגישה, ואומר לכם מה להגיד.</p>
-  <video controls playsinline preload="metadata" poster="../assets/howto_video.jpg">
-    <source src="../assets/lia-how-to-start.mp4" type="video/mp4">
+  <h1 id="title">איך מתחילים עם <bdi>Lia</bdi></h1>
+  <p class="sub" id="sub">סרטון של דקה: <bdi>Claude</bdi> יושב איתכם בפגישה, ואומר לכם מה להגיד.</p>
+  <video id="player" controls playsinline preload="metadata" poster="../assets/howto_video.jpg" src="../assets/lia-how-to-start.mp4">
     הדפדפן לא מציג את הסרטון. אפשר להוריד אותו: <a href="../assets/lia-how-to-start.mp4">הורדת הסרטון</a>.
   </video>
-  <ol>
+  <ol id="steps">
     <li>מורידים את <bdi>Lia-Setup</bdi> ומתקינים.</li>
     <li>מתחילים פגישה מהאייקון של <bdi>Lia</bdi>.</li>
     <li>פותחים את <bdi>Claude Desktop</bdi> ואומרים לו "תסתכל בליה".</li>
   </ol>
+
+  <h2>כל הסרטונים</h2>
+  <div class="list" id="list">
+    <a class="card on" data-v="start" href="?v=start">
+      <img src="../assets/howto_video.jpg" alt="" loading="lazy">
+      <div class="t">איך מתחילים</div>
+      <div class="d"><span class="len">דקה</span> · מתקינים, מתחילים פגישה, ואומרים ל-<bdi>Claude</bdi> להסתכל בליה.</div>
+    </a>
+    <a class="card" data-v="claude" href="?v=claude">
+      <img src="../assets/video_claude.jpg" alt="" loading="lazy">
+      <div class="t"><bdi>Claude</bdi> בפגישה שלכם</div>
+      <div class="d"><span class="len">דקה</span> · שומע את הפגישה בזמן אמת, אומר מה לענות וזוכר מה סוכם.</div>
+    </a>
+    <a class="card" data-v="everywhere" href="?v=everywhere">
+      <img src="../assets/video_everywhere.jpg" alt="" loading="lazy">
+      <div class="t">כל פגישה, בכל מקום</div>
+      <div class="d"><span class="len">40 שניות</span> · תמלול, זיהוי דוברים, הכתבה והיפוך שפה. הכול על המחשב שלכם.</div>
+    </a>
+  </div>
+
   <div class="row">
     <a class="btn" href="https://github.com/Danaor/lia/releases/latest">להורדה, חינם</a>
     <a class="link" href="https://github.com/Danaor/lia">לדף של <bdi>Lia</bdi> ב-<bdi>GitHub</bdi></a>
   </div>
 </main>
+<script>
+// One page for every video: ?v=<key> picks the one in the player; without it, "how to start"
+// (the address older copies of the app open). A new video = one more card + one more row here.
+(function(){
+  var V = {
+    start: {file: "lia-how-to-start.mp4", poster: "howto_video.jpg",
+            title: "איך מתחילים עם <bdi>Lia</bdi>",
+            sub: "סרטון של דקה: <bdi>Claude</bdi> יושב איתכם בפגישה, ואומר לכם מה להגיד."},
+    claude: {file: "lia-claude-in-your-meeting.mp4", poster: "video_claude.jpg",
+             title: "<bdi>Claude</bdi> בפגישה שלכם",
+             sub: "סרטון של דקה: <bdi>Claude</bdi> שומע את הפגישה בזמן אמת, אומר לכם מה לענות, וזוכר מה סוכם."},
+    everywhere: {file: "lia-every-meeting-everywhere.mp4", poster: "video_everywhere.jpg",
+                 title: "<bdi>Lia</bdi> מתמללת כל פגישה, בכל מקום",
+                 sub: "40 שניות: תמלול, זיהוי דוברים, הכתבה והיפוך שפה. הכול על המחשב שלכם."}
+  };
+  var player = document.getElementById("player");
+  function show(key, play){
+    var v = V[key]; if(!v){ key = "start"; v = V.start; }
+    document.getElementById("title").innerHTML = v.title;
+    document.getElementById("sub").innerHTML = v.sub;
+    document.getElementById("steps").style.display = key === "start" ? "" : "none";
+    player.poster = "../assets/" + v.poster;
+    player.src = "../assets/" + v.file;
+    var cards = document.querySelectorAll("#list a.card");
+    for(var i = 0; i < cards.length; i++)
+      cards[i].className = "card" + (cards[i].getAttribute("data-v") === key ? " on" : "");
+    document.title = "Lia - " + v.title.replace(/<[^>]+>/g, "");
+    if(play){ window.scrollTo(0, 0); var p = player.play(); if(p && p.catch) p.catch(function(){}); }
+  }
+  function keyOf(){ var m = /[?&]v=([a-z]+)/.exec(location.search); return m ? m[1] : "start"; }
+  document.getElementById("list").addEventListener("click", function(e){
+    var a = e.target.closest ? e.target.closest("a.card") : null;
+    if(!a || !window.history || !history.pushState) return;      // no script support: the link itself works
+    e.preventDefault();
+    var key = a.getAttribute("data-v");
+    history.pushState(null, "", "?v=" + key);
+    show(key, true);
+  });
+  window.addEventListener("popstate", function(){ show(keyOf(), false); });
+  if(keyOf() !== "start") show(keyOf(), false);
+})();
+</script>
 </body>
 </html>
